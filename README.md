@@ -71,7 +71,7 @@ const eswar = {
 |--------|-------------|-------|
 | 🏏 [**Krikbuzz Live**](https://github.com/eswarsamanthula/krikbuzz-live) | Follow simulated T20 matches and predict the next over | React · Node.js · PostgreSQL |
 | 🎓 [**OVIT College Helpdesk**](https://github.com/eswarsamanthula/vidhya-helpdesk) | Get answers with links to the college handbook | Python · Streamlit |
-| ✏️ [**Doodle Portfolio**](https://github.com/eswarsamanthula/Eswar.doodle-aesthetic) | Personal portfolio with a hand-drawn theme | HTML · CSS · JavaScript |
+| ✏️ [**Doodle Portfolio**](https://github.com/eswarsamanthula/Eswar-Portfolio) | Personal portfolio with a hand-drawn theme | HTML · CSS · JavaScript |
 | 🚦 [**Adaptive Traffic Signals**](https://github.com/eswarsamanthula/Adaptive_Traffic_Signal_Controller_Docker) | Simulate how traffic lights respond to congestion | Python · MQTT · Node-RED · Docker |
 | 🏠 [**Dormsy**](https://github.com/eswarsamanthula/Dormsy_Hostel_Management_System) | Full-stack hostel management system | React · Node.js · Supabase |
 | 🧠 [**StudyGenie AI**](https://github.com/eswarsamanthula/StudyGenie-AI) | AI-powered study planner | TypeScript · AI/ML |
