@@ -69,6 +69,10 @@ const eswar = {
 
 | Project | Description | Stack |
 |--------|-------------|-------|
+| 🏏 [**Krikbuzz Live**](https://github.com/eswarsamanthula/krikbuzz-live) | Follow simulated T20 matches and predict the next over | React · Node.js · PostgreSQL |
+| 🎓 [**OVIT College Helpdesk**](https://github.com/eswarsamanthula/vidhya-helpdesk) | Get answers with links to the college handbook | Python · Streamlit |
+| ✏️ [**Doodle Portfolio**](https://github.com/eswarsamanthula/Eswar.doodle-aesthetic) | Personal portfolio with a hand-drawn theme | HTML · CSS · JavaScript |
+| 🚦 [**Adaptive Traffic Signals**](https://github.com/eswarsamanthula/Adaptive_Traffic_Signal_Controller_Docker) | Simulate how traffic lights respond to congestion | Python · MQTT · Node-RED · Docker |
 | 🏠 [**Dormsy**](https://github.com/eswarsamanthula/Dormsy_Hostel_Management_System) | Full-stack hostel management system | React · Node.js · Supabase |
 | 🧠 [**StudyGenie AI**](https://github.com/eswarsamanthula/StudyGenie-AI) | AI-powered study planner | TypeScript · AI/ML |
 | 🚗 [**Liftly**](https://github.com/eswarsamanthula/Liftly-RideShare-Carpooling-Web-App) | Ride-share & carpooling web app | React · Node.js · MongoDB |
@@ -82,10 +86,10 @@ const eswar = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=eswarsamanthula&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eswarsamanthula&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=eswarsamanthula&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=eswarsamanthula&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="165" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=eswarsamanthula&theme=tokyonight&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA" />
+<img src="https://streak-stats.demolab.com/?user=eswarsamanthula&theme=tokyonight&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA" />
 
 </div>
 
