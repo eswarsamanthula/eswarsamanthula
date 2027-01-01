@@ -82,14 +82,16 @@ const eswar = {
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=eswarsamanthula&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" height="165" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=eswarsamanthula&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="165" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eswarsamanthula/eswarsamanthula/output/snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/eswarsamanthula/eswarsamanthula/output/snake.svg" width="100%" />
+</picture>
 
-<img src="https://streak-stats.demolab.com/?user=eswarsamanthula&theme=tokyonight&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=eswarsamanthula&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="165" />
 
 </div>
 
