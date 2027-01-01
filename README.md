@@ -91,7 +91,7 @@ const eswar = {
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/eswarsamanthula/eswarsamanthula/output/snake.svg" width="100%" />
 </picture>
 
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=eswarsamanthula&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=eswarsamanthula&layout=compact&hide_border=true&bg_color=00000000&title_color=8B5CF6&text_color=8B949E" width="420" />
 
 </div>
 
